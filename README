@@ -32,6 +32,13 @@ Example
    |   }
    https://codesearch.debian.net/show?file=libschedule-cron-events-perl_1.96-2%2Flib%2FSchedule%2FCron%2FEvents.pm&line=340#L340
 
+Colors
+======
+
+By default, dcs-cli uses colors when standard output is a terminal.
+Set `NO_COLOR <https://no-color.org/>`_ to a non-empty value to disable colors.
+An explicit ``--color`` option takes precedence over the environment.
+
 Prerequisites
 =============
 
